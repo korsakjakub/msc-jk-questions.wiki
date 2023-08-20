@@ -102,6 +102,43 @@ $$
 Where $E$ is the total energy of a closed system and $\frac{dE}{dt}$ represents its rate of change, which is zero when there is conservation of energy.
 
 # 4. Newton’s laws of dynamics and the range of their applicability; classical mechanics as a limiting case of quantum mechanics; non relativistic classical mechanics as a limiting case of relativistic classical mechanics
+## Newton’s Laws of Dynamics and Their Range of Applicability:
+
+Newton's laws of motion are fundamental principles that describe the relationship between the motion of an object and the forces acting on it. They provide the foundation for classical mechanics and are applicable to everyday objects moving at speeds much lower than the speed of light. The laws are:
+
+1. **First Law (Law of Inertia):** An object at rest remains at rest, and an object in motion continues with constant velocity, unless acted upon by an external force.
+
+2. **Second Law (Law of Acceleration):** The rate of change of momentum of an object is directly proportional to the force applied to it. $F = ma$, where $F$ is the force, $m$ is the mass, and $a$ is the acceleration.
+
+3. **Third Law (Action-Reaction):** For every action, there is an equal and opposite reaction.
+
+These laws are valid in the realm of everyday experiences but break down at extremely high speeds and in strong gravitational fields, where relativistic effects become significant.
+
+## Classical Mechanics as a Limiting Case of Quantum Mechanics:
+
+Classical mechanics is the branch of physics that deals with the motion of macroscopic objects and is described by Newton's laws. Quantum mechanics, on the other hand, deals with the behavior of subatomic particles and wave functions. At large scales and low speeds, classical mechanics emerges as a limiting case of quantum mechanics. The transition occurs due to the quantum nature of matter becoming less relevant as objects become larger.
+
+For macroscopic objects with significant mass and low velocities, the wave nature of matter becomes less pronounced, and the probabilistic behavior of quantum mechanics averages out, leading to deterministic classical behavior.
+
+## Nonrelativistic Classical Mechanics as a Limiting Case of Relativistic Classical Mechanics:
+
+Nonrelativistic classical mechanics is based on Newton's laws and is valid at speeds much lower than the speed of light. As objects approach the speed of light, relativistic effects, described by Einstein's theory of special relativity, become noticeable. In the limit of low speeds compared to the speed of light, relativistic effects become negligible, and classical mechanics is recovered.
+
+In relativistic classical mechanics, the momentum and energy of an object are modified by relativistic factors, and the classical expressions for momentum and energy become approximations valid only at non-relativistic speeds.
+
+Equation for relativistic momentum ($p$) in terms of classical momentum ($m v$):
+
+$$
+p = \frac{m v}{\sqrt{1 - \frac{v^2}{c^2}}}
+$$
+
+Where:
+- $m$ is the mass of the object.
+- $v$ is its velocity.
+- $c$ is the speed of light.
+
+This equation illustrates how the classical expression $m v$ is modified by relativistic effects to yield the correct momentum at all speeds.
+
 # 5. Postulates of quantum mechanics; measurement, state of a physical system
 # 6. Angular momentum and precession – classical and quantum description
 # 7. Variational principles in physics; examples of equations that can be derived from variational principles
