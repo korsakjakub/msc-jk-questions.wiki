@@ -26,6 +26,42 @@ Where:
 These transformations radically altered our understanding of space, time, and the nature of motion, leading to the theory of special relativity and the concept that the laws of physics are consistent across all inertial frames.
 
 # 2. Fundamental interactions; carriers and ranges of interactions, charges and characteristic energy scales
+## Fundamental Interactions:
+
+Fundamental interactions are the fundamental forces that govern the interactions between particles in the universe. There are four known fundamental interactions:
+
+1. **Gravity:** Responsible for the attraction of mass and energy. It has an infinite range and is the weakest fundamental force. Described by Einstein's general theory of relativity.
+
+2. **Electromagnetic:** Governed by electric charges. This force includes both electrical attraction and repulsion. It has infinite range and is described by classical electromagnetism.
+
+3. **Weak Nuclear:** Responsible for processes like beta decay and neutrino interactions. It operates at very short ranges inside atomic nuclei. Described by the electroweak theory.
+
+4. **Strong Nuclear:** Binds protons and neutrons in atomic nuclei. It's a short-range force and the strongest of all fundamental interactions. Described by quantum chromodynamics (QCD).
+
+## Carriers and Ranges of Interactions:
+
+Each fundamental interaction is mediated by particles known as "force carriers." These particles are exchanged between interacting particles, transmitting the force. The ranges of interactions depend on the masses of these force carrier particles:
+
+1. **Gravity:** Hypothetical particles called gravitons are thought to mediate gravity, but they haven't been detected yet. Range is theoretically infinite.
+
+2. **Electromagnetic:** Mediated by photons. Range is theoretically infinite.
+
+3. **Weak Nuclear:** Mediated by W and Z bosons. Range is very short, about the size of an atomic nucleus.
+
+4. **Strong Nuclear:** Mediated by gluons. Range is very short, confined within atomic nuclei.
+
+## Charges and Characteristic Energy Scales:
+
+Interactions involve charges associated with different properties, like electric charge (electromagnetic), weak isospin (weak), and color charge (strong). Each interaction has its characteristic energy scale:
+
+1. **Electromagnetic:** Electric charges (positive and negative) are involved. Characteristic energy scale is the electron's mass-energy ($m_e c^2$).
+
+2. **Weak Nuclear:** Involves weak isospin and hypercharge. Characteristic energy scale is the mass-energy of the W and Z bosons.
+
+3. **Strong Nuclear:** Involves color charge. Characteristic energy scale is the energy required to overcome the strong force within atomic nuclei.
+
+Understanding these interactions, their carriers, ranges, charges, and energy scales is crucial for comprehending the behavior of particles, the structure of matter, and the dynamics of the universe at both microscopic and cosmological scales.
+
 # 3. Conservation laws in physics and their relations to symmetries
 # 4. Newton’s laws of dynamics and the range of their applicability; classical mechanics as a limiting case of quantum mechanics; non relativistic classical mechanics as a limiting case of relativistic classical mechanics
 # 5. Postulates of quantum mechanics; measurement, state of a physical system
