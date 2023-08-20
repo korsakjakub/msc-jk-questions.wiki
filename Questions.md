@@ -1,65 +1,34 @@
-# 1. Inertial frames, principles of relativity, Galilean transformation, Lorentz
-transformation and its consequences.
-# 2. Fundamental interactions; carriers and ranges of interactions, charges and
-characteristic energy scales
+# 1. Inertial frames, principles of relativity, Galilean transformation, Lorentz transformation and its consequences.
+# 2. Fundamental interactions; carriers and ranges of interactions, charges and characteristic energy scales
 # 3. Conservation laws in physics and their relations to symmetries
-# 4. Newton’s laws of dynamics and the range of their applicability; classical
-mechanics as a limiting case of quantum mechanics; non-relativistic classical
-mechanics as a limiting case of relativistic classical mechanics
+# 4. Newton’s laws of dynamics and the range of their applicability; classical mechanics as a limiting case of quantum mechanics; non relativistic classical mechanics as a limiting case of relativistic classical mechanics
 # 5. Postulates of quantum mechanics; measurement, state of a physical system
 # 6. Angular momentum and precession – classical and quantum description
-# 7. Variational principles in physics; examples of equations that can be derived from
-variational principles
+# 7. Variational principles in physics; examples of equations that can be derived from variational principles
 # 8. Laws of thermodynamics
-# 9. Mechanical properties of material media: liquids, elastic media, mechanical
-waves
+# 9. Mechanical properties of material media: liquids, elastic media, mechanical waves
 # 10. Flow of incompressible fluid; Bernoulli law
-# 11. Maxwell equations, scalar and vector potential of electromagnetic field, equations
-of electromagnetic field in vacuum and in media
-# 12. Electric field in media; dielectric polarization, conduction, mobility of the charge
-carriers
-# 13. Magnetic field in media; classification of magnetic media, microscopic description
-of interactions between the magnetic moments of components of the medium
-(atoms, ions, molecules)
-# 14. Electromagnetic waves as solutions of Maxwell equations; polarization, reflection
-and refraction of electromagnetic waves, Doppler effect
-# 15. Mechanical waves, electromagnetic waves and de Broglie waves; similarities and
-differences
-# 16. Phase transitions; types of phase transitions, order parameter of phase
-transition, coexistence of phases (examples of phenomena).
-# 17.  Experimental foundations of quantum mechanics; examples of phenomena that
-can be explained in quantum mechanics, but not in classical theory
+# 11. Maxwell equations, scalar and vector potential of electromagnetic field, equations of electromagnetic field in vacuum and in media
+# 12. Electric field in media; dielectric polarization, conduction, mobility of the charge carriers
+# 13. Magnetic field in media; classification of magnetic media, microscopic description of interactions between the magnetic moments of components of the medium (atoms, ions, molecules)
+# 14. Electromagnetic waves as solutions of Maxwell equations; polarization, reflection and refraction of electromagnetic waves, Doppler effect
+# 15. Mechanical waves, electromagnetic waves and de Broglie waves; similarities and differences
+# 16. Phase transitions; types of phase transitions, order parameter of phase transition, coexistence of phases (examples of phenomena).
+# 17.  Experimental foundations of quantum mechanics; examples of phenomena that can be explained in quantum mechanics, but not in classical theory
 # 18. The uncertainty principle; limits of accuracy of measurements
-# 19. Approximate methods of quantum mechanics; theory of perturbations for
-eigenvalues of observables, Fermi Golden Rule, Born approximation for
-scattering amplitudes
-# 20. Schrödinger equation as the basis for understanding the structure of the atom
-and chemical molecule; periodic table of elements, chemical bonds
+# 19. Approximate methods of quantum mechanics; theory of perturbations for eigenvalues of observables, Fermi Golden Rule, Born approximation for scattering amplitudes
+# 20. Schrödinger equation as the basis for understanding the structure of the atom and chemical molecule; periodic table of elements, chemical bonds
 # 21. Quantum tunnelling; examples
-# 22. Physical foundations of optical spectroscopy; electron, oscillatory and rotational
-excitations of particles and the corresponding ranges of the spectrum of
-electromagnetic radiation
-# 23. Phenomena accompanying the interaction of electromagnetic radiation with
-atoms and molecules; stimulated and spontaneous emission, absorption
-# 24. Atoms in strong electric and magnetic fields (Stark effect, Zeeman effect);
-experimental studies of spin
-# 25. Thermal radiation; emissivity and absorption bodies, Kirchhoff law, blackbody
-radiation
-# 26. Diffraction and interference of waves; coherence, diffraction of radiation on
-crystals.
-# 27. Indistinguishability of elementary particles; spin versus statistics, Bose-Einstein
-condensation
-# 28. Statistical ensembles; classical and quantum statistics, thermodynamic potentials
-and their relationship to the statistical sums of respective ensembles
-# 29.  Statistical explanation of the macroscopic properties of systems of many
-particles: extensive and intensve parameters of the state of the system, equation
-of state, specific heat (gases and solids), magnetic susceptibility, etc.
-# 30. Dirac and Klein-Gordon equations; examples of physical objects described by
-these equations.
-# 31. Structure of atomic nuclei and nuclear reactions; binding energy of an atomic
-nucleus, fission and fusion, alpha and beta decays, decay chains, borders of
-stability of nuclides
+# 22. Physical foundations of optical spectroscopy; electron, oscillatory and rotational excitations of particles and the corresponding ranges of the spectrum of electromagnetic radiation
+# 23. Phenomena accompanying the interaction of electromagnetic radiation with atoms and molecules; stimulated and spontaneous emission, absorption
+# 24. Atoms in strong electric and magnetic fields (Stark effect, Zeeman effect); experimental studies of spin
+# 25. Thermal radiation; emissivity and absorption bodies, Kirchhoff law, blackbody radiation
+# 26. Diffraction and interference of waves; coherence, diffraction of radiation on crystals.
+# 27. Indistinguishability of elementary particles; spin versus statistics, Bose-Einstein condensation
+# 28. Statistical ensembles; classical and quantum statistics, thermodynamic potentials and their relationship to the statistical sums of respective ensembles
+# 29.  Statistical explanation of the macroscopic properties of systems of many particles: extensive and intensve parameters of the state of the system, equation of state, specific heat (gases and solids), magnetic susceptibility, etc.
+# 30. Dirac and Klein-Gordon equations; examples of physical objects described by these equations.
+# 31. Structure of atomic nuclei and nuclear reactions; binding energy of an atomic nucleus, fission and fusion, alpha and beta decays, decay chains, borders of stability of nuclides
 # 32. Nucleosynthesis and sources of energy of stars
-# 33. Classification of elementary particles; quarks, leptons and force carriers,
-structure of hadrons.
+# 33. Classification of elementary particles; quarks, leptons and force carriers, structure of hadrons.
 # 34. Band structure of electron states in crystals; metals, semiconductors, insulators
