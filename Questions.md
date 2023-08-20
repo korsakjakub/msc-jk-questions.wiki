@@ -32,3 +32,16 @@
 # 32. Nucleosynthesis and sources of energy of stars
 # 33. Classification of elementary particles; quarks, leptons and force carriers, structure of hadrons.
 # 34. Band structure of electron states in crystals; metals, semiconductors, insulators
+
+In solids, like crystals, the arrangement of atoms creates a periodic potential energy landscape that affects the behavior of electrons. The band structure describes the distribution of energy levels (bands) that electrons can occupy within the solid. This concept helps explain the electrical and optical properties of different materials.
+
+## Metals: 
+In metals, the valence and conduction bands partially overlap, allowing electrons to move freely. This overlap leads to high electrical conductivity as electrons can easily move through the material.
+
+## Semiconductors: 
+Semiconductors have a small energy gap between the valence and conduction bands. Electrons need a certain amount of energy, typically from thermal or external sources, to jump from the valence band to the conduction band. This characteristic gives semiconductors a moderate electrical conductivity that can be controlled by external factors.
+
+## Insulators:
+Insulators have a larger energy gap between the valence and conduction bands compared to semiconductors. This gap requires a significant amount of energy to be crossed, so electrons are bound to their positions in the valence band. This leads to very low electrical conductivity in insulating materials.
+
+The band structure is often visualized as an energy diagram where the valence and conduction bands are shown relative to the Fermi energy level, which represents the highest energy state occupied by electrons at absolute zero temperature. The behavior of electrons in these bands plays a crucial role in determining the electrical and thermal properties of materials. Mathematically, the band structure can be described by the Schrödinger equation in a periodic potential, and it is often represented using dispersion relations and the concept of k-space.
