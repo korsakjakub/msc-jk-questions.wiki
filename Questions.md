@@ -1,4 +1,30 @@
 # 1. Inertial frames, principles of relativity, Galilean transformation, Lorentz transformation and its consequences.
+## Inertial Frames:
+Inertial frames are reference frames in which an object remains at rest or moves with constant velocity unless acted upon by an external force. These frames are fundamental in understanding motion and form the basis for the principles of relativity.
+
+## Principles of Relativity:
+The principles of relativity, developed by Albert Einstein, assert that the laws of physics are the same in all inertial frames. This means that there is no absolute rest or motion and that the speed of light is constant for all observers, regardless of their relative velocities.
+
+## Galilean Transformation:
+The Galilean transformation equations describe how the position, velocity, and time coordinates of an event change between two inertial frames moving at a constant relative velocity. It works well at low velocities but fails to account for the constant speed of light and leads to inconsistencies at high speeds.
+
+## Lorentz Transformation and Its Consequences:
+The Lorentz transformation equations were introduced by Einstein to account for the effects of special relativity at high speeds. These equations include time dilation, length contraction, and relativistic addition of velocities. One of the fundamental consequences is the finite upper limit on the speed of massive objects, which is the speed of light.
+
+Equation for time dilation in Lorentz transformation:
+
+$$
+\Delta t' = \frac{\Delta t}{\sqrt{1 - \frac{v^2}{c^2}}}
+$$
+
+Where:
+- $\Delta t'$ is the time interval observed in a moving frame.
+- $\Delta t$ is the time interval in the stationary frame.
+- $v$ is the relative velocity between the two frames.
+- $c$ is the speed of light.
+
+These transformations radically altered our understanding of space, time, and the nature of motion, leading to the theory of special relativity and the concept that the laws of physics are consistent across all inertial frames.
+
 # 2. Fundamental interactions; carriers and ranges of interactions, charges and characteristic energy scales
 # 3. Conservation laws in physics and their relations to symmetries
 # 4. Newton’s laws of dynamics and the range of their applicability; classical mechanics as a limiting case of quantum mechanics; non relativistic classical mechanics as a limiting case of relativistic classical mechanics
