@@ -63,6 +63,44 @@ Interactions involve charges associated with different properties, like electric
 Understanding these interactions, their carriers, ranges, charges, and energy scales is crucial for comprehending the behavior of particles, the structure of matter, and the dynamics of the universe at both microscopic and cosmological scales.
 
 # 3. Conservation laws in physics and their relations to symmetries
+## Conservation Laws in Physics:
+
+Conservation laws are fundamental principles in physics that state certain properties of a closed physical system remain constant over time. They are derived from symmetries and invariances observed in the behavior of physical systems. Conservation laws provide insights into the underlying structure of nature and play a vital role in understanding various phenomena.
+
+Some important conservation laws include:
+
+- **Conservation of Energy:** The total energy in a closed system remains constant. It can transform between different forms (kinetic, potential, etc.), but the total amount remains unchanged.
+
+- **Conservation of Momentum:** The total momentum (mass times velocity) in a closed system remains constant unless external forces act on it. 
+
+- **Conservation of Angular Momentum:** The total angular momentum of a closed system remains constant unless acted upon by external torques.
+
+- **Conservation of Charge:** The total electric charge in a closed system remains constant. Charges can be transferred or redistributed, but the net charge remains the same.
+
+## Relations to Symmetries:
+
+Conservation laws are deeply connected to symmetries in nature. Noether's theorem, formulated by mathematician Emmy Noether, establishes a profound relationship between symmetries and conservation laws. It states that for every continuous symmetry in a physical system, there is a corresponding conserved quantity.
+
+For example:
+
+- **Time Translation Symmetry (Time Invariance):** If the laws of physics remain unchanged over time (i.e., the system behaves the same at any moment), the conservation of energy arises.
+
+- **Translation Symmetry (Spatial Invariance):** If the laws of physics remain unchanged regardless of spatial displacement (homogeneity of space), the conservation of momentum follows.
+
+- **Rotation Symmetry (Angular Invariance):** If the laws of physics remain unchanged under rotations, the conservation of angular momentum emerges.
+
+- **Gauge Symmetry (Charge Conservation):** Certain field theories exhibit local gauge symmetries. Gauge invariance leads to the conservation of electric charge.
+
+In summary, the symmetries observed in the behavior of physical systems give rise to fundamental conservation laws. These laws provide essential insights into the underlying principles of the universe and have far-reaching implications in various branches of physics, from particle physics to cosmology. 
+
+Equation related to conservation of energy:
+
+$$
+\frac{dE}{dt} = 0
+$$
+
+Where $E$ is the total energy of a closed system and $\frac{dE}{dt}$ represents its rate of change, which is zero when there is conservation of energy.
+
 # 4. Newton’s laws of dynamics and the range of their applicability; classical mechanics as a limiting case of quantum mechanics; non relativistic classical mechanics as a limiting case of relativistic classical mechanics
 # 5. Postulates of quantum mechanics; measurement, state of a physical system
 # 6. Angular momentum and precession – classical and quantum description
