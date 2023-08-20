@@ -1,1 +1,1 @@
-Welcome to the msc-jk-questions wiki!
+Just go here [questions](questions)
